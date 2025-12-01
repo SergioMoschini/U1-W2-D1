@@ -34,6 +34,8 @@ console.log(myName);
 
 let sum = 12 + 20;
 console.log(sum);
+console.log(12 + 20);
+//nb, ho preferito inserire la variabile sum in caso di future modifiche, avrei potuto solamente scrivere "console.log(12+30)"
 
 /* ESERCIZIO 4
  Crea una variable di nome "x" e assegna ad essa il numero 12.
